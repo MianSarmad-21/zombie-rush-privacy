@@ -8,7 +8,8 @@ Contact: [sarmad32111@gmail.com](mailto:sarmad32111@gmail.com)
 
 ## What the game collects
 
-- **A player ID.** The game signs you in anonymously through Unity Authentication. It creates a random ID. We do not ask for your real name, email or phone number.
+- **A player ID.** The game signs you in through Unity Authentication: as a guest with a random ID, or, on Android, with your Google Play Games account if you use one. With Google Play Games we receive your Play Games player ID so your progress can follow you to another phone. We do not ask for your real name, email or phone number.
+- **Cloud save.** Your game progress (coins, gems, owned items, Battle Pass and profile) is stored with Unity Cloud Save under your player ID, so it can be restored on a new phone.
 - **Your player name.** If you type a name, it is shown to other players on the leaderboard and in squad matches.
 - **Game progress.** Coins, gems, owned skins, battle pass progress and settings are saved on your device. Leaderboard scores are saved on Unity's servers with your player ID and name.
 - **Purchases.** Google Play or the App Store handles all payments. We never see your card details. We only receive a confirmation that a purchase was made, so the game can give you the item.
@@ -19,8 +20,8 @@ Contact: [sarmad32111@gmail.com](mailto:sarmad32111@gmail.com)
 
 ## Who receives data
 
-- Unity Technologies (Authentication, Leaderboards, Relay, LevelPlay ads, In-App Purchasing): https://unity.com/legal/privacy-policy
-- Google (the ad consent form, Google Play purchases, and Google ad networks if used through LevelPlay): https://policies.google.com/privacy
+- Unity Technologies (Authentication, Cloud Save, Leaderboards, Relay, LevelPlay ads, In-App Purchasing): https://unity.com/legal/privacy-policy
+- Google (Google Play Games sign-in, the ad consent form, Google Play purchases, and Google ad networks if used through LevelPlay): https://policies.google.com/privacy
 - LevelPlay ad network partners, under their own privacy policies.
 - Google Play / Apple App Store for purchases.
 
@@ -37,7 +38,8 @@ The game is not directed at children under 13. We do not knowingly collect perso
 - You can turn off personalised ads in your device settings.
 - **US residents ("Do Not Sell or Share My Personal Information"):** open the ••• menu in the lobby and switch DO NOT SELL MY INFO to ON. The game then tells Unity LevelPlay and its ad partners not to sell or share your data for advertising. You can also email us to make this request.
 - Uninstalling the game removes the data saved on your device.
-- To delete your leaderboard entry and player ID from Unity's servers, email us at sarmad32111@gmail.com with your player name. We delete it within 30 days.
+- **Delete your account:** in the game, open the ••• menu in the lobby and tap DELETE ACCOUNT twice. This deletes your player ID, your cloud save and your leaderboard entry from Unity's servers and your progress from the phone.
+- Without the game, see https://miansarmad-21.github.io/delete-account.html or email us at sarmad32111@gmail.com with your player name. We delete it within 30 days.
 
 ## Changes
 

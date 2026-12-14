@@ -1,6 +1,6 @@
 # Zombie Rush Privacy Policy
 
-Last updated: 14 December 2026
+Last updated: 15 December 2026
 
 Zombie Rush ("the game") is made by Trinity Club ("we"). This policy says what data the game uses, why, and who else receives it.
 
@@ -35,6 +35,7 @@ The game is not directed at children under 13. We do not knowingly collect perso
 - You can play without entering a name.
 - You can change your ad consent at any time: in the game, open the ••• menu in the lobby and choose PRIVACY CHOICES (shown where the law requires it).
 - You can turn off personalised ads in your device settings.
+- **US residents ("Do Not Sell or Share My Personal Information"):** open the ••• menu in the lobby and switch DO NOT SELL MY INFO to ON. The game then tells Unity LevelPlay and its ad partners not to sell or share your data for advertising. You can also email us to make this request.
 - Uninstalling the game removes the data saved on your device.
 - To delete your leaderboard entry and player ID from Unity's servers, email us at sarmad32111@gmail.com with your player name. We delete it within 30 days.
 
